@@ -3,14 +3,6 @@ pragma solidity ^0.7.0;
 import {TokenInterface} from "../../common/interfaces.sol";
 
 interface zeroExInterface {
-    // function transformERC20(
-    //     IERC20TokenV06 inputToken,
-    //     IERC20TokenV06 outputToken,
-    //     uint256 inputTokenAmount,
-    //     uint256 minOutputTokenAmount,
-    //     Transformation[] calldata transformations
-    // ) external payable returns (uint256 outputTokenAmount);
-
     function getTransformWallet() external view returns (IFlashWallet wallet);
 }
 
