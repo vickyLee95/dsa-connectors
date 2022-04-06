@@ -239,7 +239,7 @@ describe("Import Aave v3 Position for Avalanche", function () {
   });
 
   describe("check user AAVE position", async () => {
-    it("Should create Aave v3 position of DAI(collateral) and USDC(debt)", async () => {
+    it("Should create Aave v3 position of DAI(collateral) and ETH(debt)", async () => {
       // approve DAI to aavePool
       await token.connect(wallet0).approve(aaveAddress, parseEther("8"));
 
@@ -247,9 +247,9 @@ describe("Import Aave v3 Position for Avalanche", function () {
       await aave.connect(wallet0).supply(DAI, parseEther("8"), wallet.address, 3228);
       console.log("Supplied DAI on aave");
 
-      //borrow USDC from aave
+      //borrow ETH from aave
       await aave.connect(wallet0).borrow(ETH, parseUnits("3", 6), 2, 3228, wallet.address);
-      console.log("Borrowed USDC from aave");
+      console.log("Borrowed ETH from aave");
     });
 
     it("Should check position of user", async () => {
