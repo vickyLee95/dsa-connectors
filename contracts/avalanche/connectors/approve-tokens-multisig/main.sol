@@ -33,6 +33,6 @@ contract ApproveTokensResolver is Events {
     }
 }
 
-contract ConnectV2ApproveTokensAvalanche is ApproveTokensResolver {
+contract ConnectV2ApproveTokensMultisigAvalanche is ApproveTokensResolver {
     string constant public name = "ApproveTokens-v1";
 }
